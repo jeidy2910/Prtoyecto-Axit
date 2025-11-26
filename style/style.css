@@ -1,0 +1,19 @@
+p{
+    font-family: "Lato", sans-serif;
+}
+
+.contenedor1 {
+    background-image: url("../asset/Images/banner-bk.jpg");
+    color: white;
+}
+.contenedor1 .conte{
+    display: flex;
+
+}
+.conte img{
+    width: 50px;
+}
+.boton1{
+    border-radius: 30px;
+    background-color: rgba(0, 255, 173);
+}
