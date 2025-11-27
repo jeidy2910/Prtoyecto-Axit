@@ -1,19 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
 p{
     font-family: "Lato", sans-serif;
 }
-
 .contenedor1 {
     background-image: url("../asset/Images/banner-bk.jpg");
+    background-position: 10px 20px;
     color: white;
+    height: 600px;
+}
+.contenedor1 .conte{
+  display: flex;
+  justify-content: space-between;
+  margin: 30px 30px;
+  
 }
 .contenedor1 .conte{
     display: flex;
-
 }
 .conte img{
     width: 50px;
 }
 .boton1{
-    border-radius: 30px;
+    border-radius: 20px;
     background-color: rgba(0, 255, 173);
+}
+.contenedor2{
+    display: flex;
+    justify-content: space-evenly;
+}
+.contenedor2 h1{
+    align-items: center;
+}
+.contenedor3{
+    justify-content: baseline;
+    
+}
+.contenedor3 .contenedordentro2{
+    justify-content: flex-start;
 }
